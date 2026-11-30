@@ -5,9 +5,13 @@ h1 {
 }
 
 section {
-  font-size: 40px;
-  padding: 20px;
+  font-size: 30px;
+  padding: 10px;
   margin: 20px;
   border: 1px solid black;
   text-align: center;
+}
+
+body {
+  background-color: #fcdada;
 }
