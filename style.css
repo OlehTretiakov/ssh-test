@@ -1,3 +1,9 @@
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 50px;
+}
+
 section {
   font-size: 40px;
   padding: 20px;
